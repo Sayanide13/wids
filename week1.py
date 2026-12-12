@@ -68,7 +68,7 @@ def build_features(stock: pd.Series, vix: pd.Series) -> pd.DataFrame:
 
 
 # ---------------------------------------------------------------------------------
-# Runs your functions on real data. Use the output to answer the questions in README.md.
+# Runs your functions on real data.
 # ---------------------------------------------------------------------------------
 if __name__ == "__main__":
     import matplotlib.pyplot as plt
