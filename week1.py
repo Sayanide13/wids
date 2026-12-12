@@ -1,11 +1,7 @@
 """
 Week 1: Market Data, Returns and Volatility
 
-Write your code only inside the TODO blocks. Do not change function names or arguments:
-the autograder calls them directly.
-
-Run the autograder:   python autograder.py
-Explore real data:    python week1.py
+Write your code inside the TODO blocks, then run:  python week1.py
 """
 import numpy as np
 import pandas as pd
@@ -72,7 +68,7 @@ def build_features(stock: pd.Series, vix: pd.Series) -> pd.DataFrame:
 
 
 # ---------------------------------------------------------------------------------
-# Exploration on real data. Do not change; use it to answer the questions in README.md.
+# Runs your functions on real data. Use the output to answer the questions in README.md.
 # ---------------------------------------------------------------------------------
 if __name__ == "__main__":
     import matplotlib.pyplot as plt
