@@ -28,4 +28,4 @@ Answer these in a short `answers.md` in your fork, using your own plots and numb
 
 ## Submission
 
-Push `week1.py`, `answers.md` and your plots to your fork, and share the link on the group.
+Push `week1.py`, your plots to your fork, and share the link on the group.
